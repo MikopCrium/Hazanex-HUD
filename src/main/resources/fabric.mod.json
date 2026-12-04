@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "hazanexhud",
+  "version": "${version}",
+  "name": "Hazanex HUD",
+  "description": "HUD personalizable: disenos Minimalist, Futurist, Adventure (Hollow Knight) y Vanilla, minimapa suave, mapa grande, puntos de ruta y barra de vida de mobs.",
+  "authors": [
+    "Hazanex"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hazanex.hud.HazanexHudClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "hazanexhud.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
